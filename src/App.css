@@ -39,7 +39,7 @@ input::placeholder {
 .divout {
   text-align: center;
 }
-button {
+.buttonlog{
   width: 320px;
   border-radius: 15px;
   background-color: white;
@@ -48,4 +48,28 @@ button {
 .h1color {
   color: skyblue;
   margin: 10px 0;
+}
+.inputpro{
+  border-color: lightblue;
+  border-width: 5px;
+}
+.buttonpro{
+  height: 50px;
+  width: 50px;
+  border-radius: 100px;
+}
+.divcar{
+  width: 150px;
+  height: 210px;
+  border-radius: 25px;
+  background-color: white;
+  border-color: lightblue;
+  border-width: 20px;
+}
+img{
+  width: 100px;
+  margin: 20px;
+}
+.h1cc{
+  color: black;
 }

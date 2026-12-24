@@ -1,15 +1,21 @@
+import { useState } from 'react'
 import './App.css'
+import Product from './product.jsx'
 
 function App() {
+  const [showProduct, setShowProduct] = useState(false)
+
+  if (showProduct) {
+    return <Product />
+  }
+
   return (
     <>
-      {/* TITLE */}
       <div>
         <h1>SHOPPING</h1>
         <h2>Please Sign Up To Start Ordering</h2>
       </div>
 
-      {/* LOGIN PAGE */}
       <form className="div2" onSubmit={(e) => e.preventDefault()}>
         <input
           placeholder="USERNAME"
@@ -25,7 +31,11 @@ function App() {
       </form>
 
       <div className="divout">
-        <button type="submit" className="h1color">
+        <button
+          type="submit"
+          className="buttonlog"
+          onClick={() => setShowProduct(true)}
+        >
           SUBMIT
         </button>
       </div>
@@ -34,3 +44,4 @@ function App() {
 }
 
 export default App
+
