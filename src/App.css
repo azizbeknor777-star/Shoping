@@ -39,7 +39,7 @@ input::placeholder {
 .divout {
   text-align: center;
 }
-.buttonlog{
+.buttonlog {
   width: 320px;
   border-radius: 15px;
   background-color: white;
@@ -49,16 +49,16 @@ input::placeholder {
   color: skyblue;
   margin: 10px 0;
 }
-.inputpro{
+.inputpro {
   border-color: lightblue;
   border-width: 5px;
 }
-.buttonpro{
+.buttonpro {
   height: 50px;
   width: 50px;
   border-radius: 100px;
 }
-.divcar{
+.divcar {
   width: 150px;
   height: 210px;
   border-radius: 25px;
@@ -66,10 +66,10 @@ input::placeholder {
   border-color: lightblue;
   border-width: 20px;
 }
-img{
+img {
   width: 100px;
   margin: 20px;
 }
-.h1cc{
+.h1cc {
   color: black;
 }
